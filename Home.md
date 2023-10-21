@@ -2,7 +2,7 @@ Welcome to the Markdown Here wiki!
 
 Should anything else be here? Add it (either here or in another page)!
 
-Check out the [Markdown Here Cheatsheet](https://github.com/danielkurniadi/markdown-here/wiki/Markdown-Here-Cheatsheet) to discover what you can do in Markdown Here. (There is also a [Markdown Cheatsheet](https://github.com/danielkurniadi/markdown-here/wiki/Markdown-Cheatsheet) that is not specific to Markdown Here.)
+Check out the [Markdown Here Cheatsheet](https://github.com/danielkurniadi/markdown-here/wiki/Markdown-101-Cheatsheet) to discover what you can do in Markdown Here. (There is also a [Markdown Cheatsheet](https://github.com/danielkurniadi/markdown-here/wiki/Markdown-Cheatsheet) that is not specific to Markdown Here.)
 
 Sometimes Markdown Here is discovered to work in unexpected places. Sometimes imperfectly. Check out the [Compatibility](https://github.com/danielkurniadi/markdown-here/wiki/Compatibility) page for more info.
 
